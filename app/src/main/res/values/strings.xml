@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Pokedex</string>
+    <string name="welcome_message">Welcome to your Pokédex!</string>
+    <string name="instructions">Browse the list and tap to view details.</string>
+    <string name="unknown">Unknown</string>
+    <string name="required_field">This field is required</string>
+    <string name="invalid_entry">Enter a valid entry</string>
+    <string name="email">"Email"</string>
+    <string name="password">"Password"</string>
+    <string name="sign_in">"Sign in"</string>
+    <string name="previous">"prev"</string>
+    <string name="next">"next"</string>
+</resources>
